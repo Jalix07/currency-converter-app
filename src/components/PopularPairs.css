@@ -1,0 +1,65 @@
+.popular-pairs {
+  background: white;
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  margin: 3rem 0;
+}
+
+.popular-pairs h2 {
+  color: #667eea;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.pairs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.pair-card {
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.pair-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.pair-flags {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.pair-flags span {
+  margin: 0 0.2rem;
+}
+
+.pair-names {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.pair-rate {
+  color: #4caf50;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .popular-pairs {
+    padding: 1.5rem;
+  }
+  
+  .pairs-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}

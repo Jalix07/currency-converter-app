@@ -1,0 +1,70 @@
+.crypto-converter {
+  width: 100%;
+}
+
+.converter-row {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.arrow {
+  font-size: 2rem;
+  color: #667eea;
+  margin-top: 1.5rem;
+}
+
+.crypto-stats {
+  margin-top: 3rem;
+  padding: 2rem;
+  background: #f9f9f9;
+  border-radius: 15px;
+}
+
+.crypto-stats h3 {
+  color: #667eea;
+  margin-bottom: 1.5rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.crypto-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.crypto-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.crypto-name {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.crypto-price {
+  color: #4caf50;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .converter-row {
+    flex-direction: column;
+  }
+  
+  .arrow {
+    transform: rotate(90deg);
+  }
+}
